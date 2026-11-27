@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "url": "https://example.com/path/to/uploaded_script.lua",
+  "sha256": "PUT_THE_ACTUAL_SHA256_HASH_HERE"
+}
