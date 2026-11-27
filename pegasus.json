@@ -1,0 +1,28 @@
+{
+  "libraries": [
+    {
+      "version": "3.2",
+      "libs": [
+        {
+          "name": "libsigner.so",
+          "url":  "https://dr-a57.pages.dev/64-2/libsigner.so?force=true",
+          "sha256": "6279a9d76948aa75044ce7afa34c211214955a108dff81572a4eea37d839a215"
+        },
+        {
+          "name": "libshadowhook.so",
+          "url":  "https://dr-a57.pages.dev/lu/64/libshadowhook.so?force=true",
+          "sha256": "8715bd105f11f7c60bda4d82a1f84372e870448d890b5f8d51d469492b4e6932"
+        }
+      ],
+      "sound_url":    "https://dr-a57.pages.dev/md.mp3?force=true",
+      "sound_name":   "md.mp3",
+      "sound_sha256": "1d33de04b0d9dd66ea684d90014c51f62225c4bd3799c38affdf7036491a4df4",
+
+      "lua": {
+        "name":   "main.lua",
+        "url":    "https://dr-a57.pages.dev/lu/d.lua?force=true",
+        "sha256": "c45670ea70ef5932f4b9a03bbf42c36214926b0fce371ffdabc9836b46ed1b27"
+      }
+    }
+  ]
+}
