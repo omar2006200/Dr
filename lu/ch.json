@@ -1,5 +1,33 @@
 {
-  "version": "1.0.0",
+  "version": 2,
   "url": "https://dr-a57.pages.dev/lu/d.lua?force=true",
-  "sha256": "c45670ea70ef5932f4b9a03bbf42c36214926b0fce371ffdabc9836b46ed1b27"
+  "sha256": "c45670ea70ef5932f4b9a03bbf42c36214926b0fce371ffdabc9836b46ed1b27",
+
+  "shadowhook": {
+    "version": 1,
+    "abis": {
+      "arm64-v8a": {
+        "url": "https://dr-a57.pages.dev/lu/64/libshadowhook.so",
+        "sha256": "8715bd105f11f7c60bda4d82a1f84372e870448d890b5f8d51d469492b4e6932"
+      },
+      "armeabi-v7a": {
+        "url": "https://dr-a57.pages.dev/lu/32/libshadowhook.so",
+        "sha256": "ab568add583d7ce920162b3242ab7acd13e02126d3828f61e330038d1cf0c434"
+      }
+    }
+  },
+
+  "bridge": {
+    "version": 1,
+    "abis": {
+      "arm64-v8a": {
+        "url": "https://dr-a57.pages.dev/lu/64/liblua_bridge.so",
+        "sha256": "92ecbd36011bb10a11f9f6b67cfe806e301d3bc9692263c6efbee07b14acddd7"
+      },
+      "armeabi-v7a": {
+        "url": "https://dr-a57.pages.dev/lu/32/liblua_bridge.so",
+        "sha256": "3065e4e9ba3b9ca99ddec03055f30e013b1f684585b431ca8e37772f4ae4e2d0"
+      }
+    }
+  }
 }
