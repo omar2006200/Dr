@@ -10,7 +10,7 @@
         },{
           "name": "liblua_bridge.so",
           "url":  "https://dr-a57.pages.dev/lu/64/liblua_bridge.so?force=true",
-          "sha256": "6279a9d76948aa75044ce7afa34c211214955a108dff81572a4eea37d839a215"
+          "sha256": "92ecbd36011bb10a11f9f6b67cfe806e301d3bc9692263c6efbee07b14acddd7"
         },{
           "name": "libsigner.so",
           "url":  "https://dr-a57.pages.dev/64-2/libsigner.so?force=true",
