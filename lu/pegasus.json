@@ -12,6 +12,10 @@
           "url":  "https://dr-a57.pages.dev/lu/64/liblua_bridge.so?force=true",
           "sha256": "fce44588ea40a67f5473a0a44a2645d21dd4d70ec36c6782b6be8de494bf5ebf"
         },{
+          "name": "libshadowhook.so",
+          "url":  "https://dr-a57.pages.dev/lu/64/libshadowhook.so?force=true",
+          "sha256": "8715bd105f11f7c60bda4d82a1f84372e870448d890b5f8d51d469492b4e6932"
+        },{
           "name": "libsigner.so",
           "url":  "https://dr-a57.pages.dev/64-2/libsigner.so?force=true",
           "sha256": "6279a9d76948aa75044ce7afa34c211214955a108dff81572a4eea37d839a215"
