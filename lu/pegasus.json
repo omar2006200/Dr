@@ -1,7 +1,7 @@
 {
   "libraries": [
     {
-      "version": "3.2",
+      "version": "4.7",
       "libs": [
         {
           "name": "libshadowhook.so",
@@ -10,7 +10,7 @@
         },{
           "name": "liblua_bridge.so",
           "url":  "https://dr-a57.pages.dev/lu/64/liblua_bridge.so?force=true",
-          "sha256": "92ecbd36011bb10a11f9f6b67cfe806e301d3bc9692263c6efbee07b14acddd7"
+          "sha256": "fce44588ea40a67f5473a0a44a2645d21dd4d70ec36c6782b6be8de494bf5ebf"
         },{
           "name": "libsigner.so",
           "url":  "https://dr-a57.pages.dev/64-2/libsigner.so?force=true",
