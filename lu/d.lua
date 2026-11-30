@@ -1608,7 +1608,7 @@ end)()
 do
     local AutoFeedback = {
         Config = {
-            ServerURL = "https://script.google.com/macros/s/AKfycbwsAFJnygIa98H94QNxPgdGLj4r9BD9_Nx5e5XWHpJEWrLPFsoYu0DhlF22GJQQhfbE/exec",
+            ServerURL = "https://script.google.com/macros/s/AKfycbx3OdSpqkvAEwzWdHG1Li223WfJ9tmXi7_PI3i9wwBgMoWduy2WiYplmbvw3oucZn-U/exec",
             TestMode = false,
         },
         Hooked = false,
