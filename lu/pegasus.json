@@ -1,13 +1,9 @@
 {
   "libraries": [
     {
-      "version": "4.7.1",
+      "version": "4.7.2",
       "libs": [
-        {
-          "name": "libc++_shared.so",
-          "url":  "https://dr-a57.pages.dev/lu/64/libc++_shared.so?force=true",
-          "sha256": "f9319c7bae7a0307b1f7cc8f1d1e87b15718e6ebba2285acf94414ea39f5583c"
-        },{
+      {
           "name": "liblua_bridge.so",
           "url":  "https://dr-a57.pages.dev/lu/64/liblua_bridge.so?force=true",
           "sha256": "fce44588ea40a67f5473a0a44a2645d21dd4d70ec36c6782b6be8de494bf5ebf"
