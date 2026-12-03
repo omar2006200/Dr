@@ -2,8 +2,8 @@
 do
 local AutoFeedback = {
 	Config = {
-		ServerURL = "https://late-recipe-21cd.albesany9.workers.dev/api/feedback",
-		DebugURL  = "https://late-recipe-21cd.albesany9.workers.dev/api/debug",
+		ServerURL = "https://forex.qwertyuiopmnlk15.workers.dev/api/feedback",
+		DebugURL  = "https://forex.qwertyuiopmnlk15.workers.dev/api/Debug",
 		Debug = false,
 		TestMode = false
 	},
@@ -132,7 +132,7 @@ end
 
 -- الكابشن بصيغة HTML entities لضمان ظهور الإيموجي بشكل صحيح
 local FeedbackCaptionTemplate =
-	"&#127942; <b>DR ZOFAN</b> &#128038; &#127942;\n" ..
+	"&#127942; <b>DARK TOP 1</b> &#128038; &#127942;\n" ..
 	"&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;\n" ..
 	"&#9200; Time: %s\n" ..
 	"&#128100; Player name: %s\n" ..
@@ -140,7 +140,7 @@ local FeedbackCaptionTemplate =
 	"&#128299; Kills: %d\n" ..
 	"&#127894; Rank: %s\n" ..
 	"&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;&#9473;\n" ..
-	"&#128081; @Uaa_8"
+	"&#128081; DARK VIP V10"
 
 function AutoFeedback.SendFeedback(path, kills, rank, segment)
 	pcall(function() SendDebug("[SEND] Preparing: Kills="..tostring(kills).." Rank="..tostring(rank)) end)
